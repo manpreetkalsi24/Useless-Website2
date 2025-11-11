@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Useless Progress Bar</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+    <main class="center">
+        <h1>Useless Progress Bar</h1>
+        <p class="muted">It looks busy. It does nothing useful.</p>
+
+        <div class="bar-wrap" aria-hidden="true">
+            <div id="progress" class="progress"></div>
+        </div>
+
+        <div class="controls">
+            <button id="toggle">Start</button>
+            <button id="glitch">Glitch</button>
+            <button id="random">Randomize</button>
+        </div>
+
+        <p id="status" class="status">Idle</p>
+    </main>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
